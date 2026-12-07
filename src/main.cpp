@@ -191,7 +191,7 @@ class $modify(MyMenuLayer, MenuLayer) {
     }
 };
 
-$on_game(Loaded) {
+$on_game(TexturesLoaded) {
     // Retain settings from last session
     createWashee(Mod::get()->getSettingValue<bool>("enable-washee"));
     createMoe(Mod::get()->getSettingValue<bool>("enable-moe"));
